@@ -17,6 +17,7 @@
 <body>
 <a href="#main-content">Skip to Main Content</a>
 <header role="banner">
+    <button id="theme-toggle">🌙 Dark Mode</button>
     <h1>Bhumika Jain</h1>
 
     <nav aria-label="Main Navigation">
@@ -31,29 +32,59 @@
 
 <main id="main-content">
 
-<section aria-labelledby="hero-heading">
-    <h2 id="hero-heading">Welcome to My Portfolio</h2>
-    <p>
-        Aspiring Web Developer and B.Tech Student passionate about building accessible websites.
-    </p>
-</section>
+<main id="main-content">
 
-<section aria-labelledby="skills-heading">
-    <h2 id="skills-heading">Skills</h2>
-    <ul>
-        <li>HTML5</li>
-        <li>CSS3</li>
-        <li>JavaScript</li>
-        <li>Java</li>
-    </ul>
-</section>
+    <div class="grid-layout">
+
+        <section class="card">
+            <h2>About Me</h2>
+            <p>
+                Hello! I'm <strong>Bhumika Jain</strong>, a B.Tech student passionate about
+                Web Development, Java, Data Structures & Algorithms, and AI.
+            </p>
+
+            <p>
+                I enjoy creating responsive, accessible, and user-friendly web applications.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Skills</h2>
+
+            <div class="skills">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Java</span>
+                <span>React</span>
+                <span>Node.js</span>
+                <span>MySQL</span>
+                <span>Git</span>
+            </div>
+        </section>
+
+    </div>
+
+</main>
 
 </main>
 
 <footer role="contentinfo">
     <p>&copy; 2026 Bhumika Jain</p>
 </footer>
+<script>
+const btn = document.getElementById("theme-toggle");
 
+btn.addEventListener("click", () => {
+    document.body.classList.toggle("dark");
+
+    if(document.body.classList.contains("dark")){
+        btn.textContent = "☀️ Light Mode";
+    } else {
+        btn.textContent = "🌙 Dark Mode";
+    }
+});
+</script>
 </body>
 
 </html>

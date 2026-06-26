@@ -10,7 +10,7 @@
 <meta name="keywords" content="Portfolio, Web Developer, HTML5, Accessibility">
 </head>
 <body>
-<a href="#main-content">Skip to Main Content</a>
+<a href="#main-content" class="skip-link">Skip to Main Content</a>
 <header>
     <h1>My Projects</h1>
 </header>
@@ -26,21 +26,36 @@
 
 <main id="main-content">
 
-<section aria-labelledby="project-heading">
-    <h2 id="project-heading">Featured Projects</h2>
 
-    <article>
-        <h3>Placement Management System</h3>
-        <p>Full-stack placement portal using React, Node.js and MySQL.</p>
-    </article>
+    <h2>My Projects</h2>
 
-    <article>
-        <h3>Mental health Comapnion</h3>
-        <p>AI driven project</p>
-    </article>
+    <div class="grid-layout">
 
-</section>
+        <section class="card">
+            <h3>Placement Management System</h3>
+            <p>
+                A full-stack placement portal built using React, Node.js, Express, and MySQL.
+            </p>
+        </section>
 
+        <section class="card">
+            <h3>Indian Touch Jewellery Website</h3>
+            <p>
+                A responsive jewellery shopping website with category filtering and attractive UI.
+            </p>
+        </section>
+
+        <section class="card">
+            <h3>Portfolio Website</h3>
+            <p>
+                A semantic HTML5 portfolio with accessibility, SEO optimization, and responsive design.
+            </p>
+        </section>
+
+    </div>
+
+
+ 
 </main>
 
 <footer>
